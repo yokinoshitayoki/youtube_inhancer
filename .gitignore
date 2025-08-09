@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+.env
+.env.*
+
+# Project
+downloads/*
+!downloads/.gitkeep
+*.log
+*.tmp
+*.mp4
+*.webm
+
+# Editors/OS
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+

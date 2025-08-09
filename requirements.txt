@@ -1,0 +1,5 @@
+yt-dlp
+starlette
+uvicorn
+aiofiles
+sse-starlette
